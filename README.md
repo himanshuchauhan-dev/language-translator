@@ -1,8 +1,59 @@
-# React + Vite
+# 🌍 Language Translator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern language translator web application built with React. It allows users to translate text between multiple languages using a translation API with a clean and responsive user interface.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Translate text between multiple languages
+- Select source and target languages
+- Swap languages
+- Responsive UI
+- Fast translation
+- Error handling
+
+## 🛠️ Tech Stack
+
+- React.js
+- JavaScript (ES6+)
+- CSS
+- Vite
+- Translation API
+
+## 📂 Project Structure
+
+
+src/
+public/
+package.json
+vite.config.js
+
+
+## 🌐 Live Demo
+
+https://himanshuchauhan-dev.github.io/language-translator/
+
+## ⚙️ Installation
+
+bash
+git clone https://github.com/himanshuchauhan-dev/language-translator.git
+
+cd language-translator
+
+npm install
+
+npm run dev
+
+
+## 📸 Screenshot
+
+Add your project screenshot here.
+
+## 👨‍💻 Author
+
+*Himanshu Chauhan*
+
+GitHub: https://github.com/himanshuchauhan-dev
+
+## ⭐ Support
+
+If you like this project, don't forget to star this repository.
